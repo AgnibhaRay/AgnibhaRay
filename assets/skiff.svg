@@ -1,14 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" fill="none" role="img" aria-labelledby="title desc">
-    <title id="title">Skiff</title><desc id="desc">02 / BARE-METAL CLOUD. Build the platform beneath it. DEVELOPER PREVIEW</desc>
-    <rect width="640" height="240" rx="12" fill="#211D1C"/>
-    <path d="M1 1H639V239H1Z" stroke="#F5BE85" stroke-opacity=".12"/>
-    <text x="30" y="39" fill="#F5BE85" font-family="'Courier New',monospace" font-size="13" letter-spacing="2">02 / BARE-METAL CLOUD</text>
-    <text x="27" y="123" fill="#F0F2EF" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Skiff</text>
-    <text x="30" y="161" fill="#B5C0CB" font-family="Arial,Helvetica,sans-serif" font-size="18">Build the platform beneath it.</text>
-    <text x="30" y="211" fill="#F5BE85" font-family="'Courier New',monospace" font-size="13" letter-spacing="1">GO / LINUX / CLI / MCP</text>
-    <g stroke="#F5BE85" color="#F5BE85" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M487 94V121M418 121H556M418 121V144M487 121V144M556 121V144" opacity=".65"/>
-    <rect x="453" y="47" width="68" height="47" rx="6" fill="currentColor" fill-opacity=".08"/><path d="M468 62H506M468 73H490"/>
-    <rect x="391" y="144" width="54" height="44" rx="6"/><rect x="460" y="144" width="54" height="44" rx="6"/><rect x="529" y="144" width="54" height="44" rx="6"/>
-    <path d="M406 157H430M406 166H430M406 175H421M475 157H499M475 166H499M475 175H490M544 157H568M544 166H568M544 175H559" opacity=".7"/><circle cx="487" cy="121" r="4" fill="currentColor"/></g>
-    <text x="488" y="213" text-anchor="middle" fill="#F5BE85" fill-opacity=".6" font-family="'Courier New',monospace" font-size="11" letter-spacing="2">DEVELOPER PREVIEW</text>
-    </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Skiff — cloud platform</title><desc id="d">a cloud on my own metal. ◐ DEV PREVIEW. plane: go control plane; runs: containers · pg · s3; sdk: cli · mcp · console</desc>
+<style>
+.m{font-family:ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace} .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .f{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;font-style:italic}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+@keyframes dash{to{stroke-dashoffset:-40}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-90px);opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes sway{to{transform:translateX(60px)}}@keyframes bob{0%,100%{transform:translateY(0) rotate(-2.5deg)}50%{transform:translateY(4px) rotate(2.5deg)}}@keyframes drift{0%{transform:translateX(-60px)}100%{transform:translateX(260px)}}</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A1B4BB" fill-opacity=".11"/></pattern>
+
+</defs>
+
+<rect x=".5" y=".5" width="599" height="339" rx="16" fill="#0E141B" stroke="#F5BE85" stroke-opacity=".28"/>
+<rect x="300" y="64" width="284" height="262" rx="10" fill="url(#dots)"/>
+<text x="32" y="44" class="m" font-size="14" letter-spacing="2" fill="#F5BE85">MODULE 02 <tspan fill="#66778A">/ CLOUD PLATFORM</tspan></text>
+<rect x="427.8" y="25" width="148.2" height="26" rx="13" fill="#F5BE85" fill-opacity=".1" stroke="#F5BE85" stroke-opacity=".45"/>
+<text x="501.9" y="43" class="m" font-size="13" letter-spacing="1" fill="#F5BE85" text-anchor="middle">◐ DEV PREVIEW</text>
+<text x="29" y="128" class="s" font-size="58" font-weight="800" letter-spacing="-2.5" fill="#EEF0EA">Skiff</text>
+<text x="32" y="166" class="f" font-size="21" fill="#A3B0BB">a cloud on my own metal.</text>
+<path d="M32 194H276" stroke="#243241" stroke-dasharray="3 4"/>
+<text x="32" y="226" class="m" font-size="15"><tspan fill="#66778A">plane </tspan><tspan fill="#A3B0BB" x="96">go control plane</tspan></text><text x="32" y="250" class="m" font-size="15"><tspan fill="#66778A">runs  </tspan><tspan fill="#A3B0BB" x="96">containers · pg · s3</tspan></text><text x="32" y="274" class="m" font-size="15"><tspan fill="#66778A">sdk   </tspan><tspan fill="#A3B0BB" x="96">cli · mcp · console</tspan></text>
+<text x="32" y="318" class="m" font-size="13" letter-spacing="1.5" fill="#F5BE85">GO · LINUX · S3 · MCP</text>
+
+<clipPath id="sea"><rect x="301" y="65" width="282" height="260" rx="10"/></clipPath>
+<g clip-path="url(#sea)">
+<g style="animation:drift 14s linear infinite"><path d="M330 104a12 12 0 0 1 22-7a14 14 0 0 1 26 4a10 10 0 0 1-2 20h-42a9 9 0 0 1-4-17z" stroke="#A3B0BB" stroke-opacity=".5"/><text x="358" y="140" class="m" font-size="10" fill="#66778A" text-anchor="middle">"the cloud"</text></g>
+<rect x="301" y="200" width="282" height="125" fill="#F5BE85" fill-opacity=".04"/>
+<g style="animation:sway 4s linear infinite"><path d="M240 196q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0" stroke="#F5BE85" stroke-opacity=".7" stroke-width="1.6"/><path d="M225 208q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0q15 -8 30 0t30 0" stroke="#F5BE85" stroke-opacity=".25"/></g>
+<rect x="392" y="232" width="160" height="15" rx="2" fill="#141C26" stroke="#F5BE85" stroke-opacity=".4"/><path d="M400 239.5h60" stroke="#F5BE85" stroke-opacity=".25" stroke-dasharray="2 2"/><circle cx="514" cy="239.5" r="2.6" fill="#97E5C6" style="animation:twinkle 0.8s -0.0s infinite"/><circle cx="525" cy="239.5" r="2.6" fill="#F5BE85" style="animation:twinkle 1.7s -0.2s infinite"/><circle cx="536" cy="239.5" r="2.6" fill="#FF7A45" style="animation:twinkle 1.1s -0.4s infinite"/><rect x="392" y="251" width="160" height="15" rx="2" fill="#141C26" stroke="#F5BE85" stroke-opacity=".4"/><path d="M400 258.5h60" stroke="#F5BE85" stroke-opacity=".25" stroke-dasharray="2 2"/><circle cx="514" cy="258.5" r="2.6" fill="#F5BE85" style="animation:twinkle 1.1s -0.4s infinite"/><circle cx="525" cy="258.5" r="2.6" fill="#FF7A45" style="animation:twinkle 2.0s -0.6s infinite"/><circle cx="536" cy="258.5" r="2.6" fill="#97E5C6" style="animation:twinkle 1.4s -0.8s infinite"/><rect x="392" y="270" width="160" height="15" rx="2" fill="#141C26" stroke="#F5BE85" stroke-opacity=".4"/><path d="M400 277.5h60" stroke="#F5BE85" stroke-opacity=".25" stroke-dasharray="2 2"/><circle cx="514" cy="277.5" r="2.6" fill="#FF7A45" style="animation:twinkle 1.4s -0.8s infinite"/><circle cx="525" cy="277.5" r="2.6" fill="#97E5C6" style="animation:twinkle 0.8s -1.0s infinite"/><circle cx="536" cy="277.5" r="2.6" fill="#F5BE85" style="animation:twinkle 1.7s -1.2s infinite"/><rect x="392" y="289" width="160" height="15" rx="2" fill="#141C26" stroke="#F5BE85" stroke-opacity=".4"/><path d="M400 296.5h60" stroke="#F5BE85" stroke-opacity=".25" stroke-dasharray="2 2"/><circle cx="514" cy="296.5" r="2.6" fill="#97E5C6" style="animation:twinkle 1.7s -1.2s infinite"/><circle cx="525" cy="296.5" r="2.6" fill="#F5BE85" style="animation:twinkle 1.1s -1.4s infinite"/><circle cx="536" cy="296.5" r="2.6" fill="#FF7A45" style="animation:twinkle 2.0s -1.6s infinite"/>
+<text x="472" y="322" class="m" font-size="11" letter-spacing="2" fill="#66778A" text-anchor="middle">MY OWN METAL</text>
+<g style="animation:bob 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 80%">
+<path d="M420 128V170" stroke="#EEF0EA" stroke-opacity=".7"/><path d="M420 130l20 7l-20 7z" fill="#FF7A45"/>
+<rect x="400" y="160" width="26" height="18" fill="#F5BE85" fill-opacity=".25" stroke="#F5BE85"/><rect x="428" y="160" width="26" height="18" fill="#97E5C6" fill-opacity=".2" stroke="#97E5C6"/><rect x="456" y="160" width="26" height="18" fill="#B9A7FF" fill-opacity=".2" stroke="#B9A7FF"/>
+<rect x="414" y="142" width="26" height="18" fill="#7CC4FF" fill-opacity=".2" stroke="#7CC4FF"/>
+<path d="M382 178H512L496 198H396Z" fill="#141C26" stroke="#F5BE85"/>
+</g></g>
+</svg>
