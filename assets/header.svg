@@ -1,41 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" fill="none" role="img" aria-labelledby="title desc">
-<title id="title">Agnibha Ray — systems, from the inside out</title>
-<desc id="desc">An engineering notebook connecting data, storage engines, APIs, and products. Backend engineering, data platforms, infrastructure, and applied AI.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Agnibha Ray — systems, from the inside out</title><desc id="d">Datasheet-style banner. Agnibha Ray, general-purpose systems engineer based in Tribeni, India. Data engineer on financial data products; after hours building a database, a bare-metal cloud and AI agents. Works in Go, Python, TypeScript and SQL. An exploded diagram stacks bare metal, storage, data, APIs, product and agents.</desc>
+<style>
+.m{font-family:ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace} .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .f{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;font-style:italic}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+@keyframes dash{to{stroke-dashoffset:-40}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-90px);opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes float0{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.0px)}}
+@keyframes float1{0%,100%{transform:translateY(0)}50%{transform:translateY(-3.6px)}}
+@keyframes float2{0%,100%{transform:translateY(0)}50%{transform:translateY(-5.2px)}}
+@keyframes float3{0%,100%{transform:translateY(0)}50%{transform:translateY(-6.8px)}}
+@keyframes float4{0%,100%{transform:translateY(0)}50%{transform:translateY(-8.4px)}}
+@keyframes float5{0%,100%{transform:translateY(0)}50%{transform:translateY(-10.0px)}}
+@keyframes ticker{to{transform:translateX(-1960px)}}</style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1280" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#101A25"/><stop offset="1" stop-color="#10141C"/></linearGradient>
-<radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1090 110) rotate(145) scale(440 380)" gradientUnits="userSpaceOnUse"><stop stop-color="#274E4A" stop-opacity=".5"/><stop offset="1" stop-color="#10141C" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A1B4BB" fill-opacity=".13"/></pattern>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A1B4BB" fill-opacity=".11"/></pattern>
+
 </defs>
-<rect width="1280" height="440" rx="24" fill="url(#bg)"/><rect width="1280" height="440" rx="24" fill="url(#glow)"/>
-<path d="M746 0H1256Q1280 0 1280 24V416Q1280 440 1256 440H746Z" fill="url(#grid)"/>
-<rect x="40.5" y="40.5" width="1199" height="359" rx="12" stroke="#D0E0E3" stroke-opacity=".14"/>
-<path d="M64 80H100" stroke="#97E5C6" stroke-width="3"/>
-<text x="116" y="85" fill="#B8C8D2" font-family="'Courier New',monospace" font-size="15" letter-spacing="3">ENGINEERING / SELECTED WORK</text>
-<text x="64" y="186" fill="#F0F2EF" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="700" letter-spacing="-4">Agnibha Ray</text>
-<text x="67" y="244" fill="#97E5C6" font-family="Arial,Helvetica,sans-serif" font-size="33" letter-spacing="-.7">Systems, from the inside out.</text>
-<text x="67" y="291" fill="#AABAC7" font-family="Arial,Helvetica,sans-serif" font-size="19">Storage engines. Data platforms. Developer tools.</text>
-<g font-family="'Courier New',monospace" font-size="13" letter-spacing="1.7" fill="#D8E4E5">
-<rect x="66" y="334" width="58" height="30" rx="5" fill="#97E5C6" fill-opacity=".09" stroke="#97E5C6" stroke-opacity=".3"/><text x="84" y="354">GO</text>
-<rect x="136" y="334" width="100" height="30" rx="5" fill="none" stroke="#B8C8D2" stroke-opacity=".2"/><text x="153" y="354">PYTHON</text>
-<rect x="248" y="334" width="116" height="30" rx="5" fill="none" stroke="#B8C8D2" stroke-opacity=".2"/><text x="265" y="354">SYSTEMS</text>
-<rect x="376" y="334" width="139" height="30" rx="5" fill="none" stroke="#B8C8D2" stroke-opacity=".2"/><text x="393" y="354">APPLIED AI</text>
+
+<rect width="1280" height="580" rx="20" fill="#0A0E13"/>
+<radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 160) scale(420 340)"><stop stop-color="#FF7A45" stop-opacity=".16"/><stop offset="1" stop-color="#FF7A45" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 520) scale(520 300)"><stop stop-color="#97E5C6" stop-opacity=".09"/><stop offset="1" stop-color="#97E5C6" stop-opacity="0"/></radialGradient>
+<rect width="1280" height="580" rx="20" fill="url(#g1)"/><rect width="1280" height="580" rx="20" fill="url(#g2)"/>
+<rect x="700" y="96" width="548" height="404" fill="url(#dots)"/>
+<rect x="32.5" y="32.5" width="1215" height="467" rx="6" stroke="#243241"/>
+<path d="M28 32h-12M32 28v-12M1252 32h12M1248 28v-12M28 500h-12M32 504v12M1252 500h12M1248 504v12" stroke="#66778A" stroke-width="1"/>
+<circle cx="70" cy="60" r="4" fill="#97E5C6" class="pulse"/>
+<text x="84" y="65" class="m" font-size="13" letter-spacing="2" fill="#A3B0BB"><tspan fill="#FF7A45" font-weight="700">AGNI-26</tspan>  ▸  DATASHEET  ▸  REV 2026.12</text>
+<text x="1216" y="65" class="m" font-size="13" letter-spacing="2" fill="#66778A" text-anchor="end">22.99°N 88.40°E · TRIBENI, IN · UTC+05:30</text>
+<path d="M64 84H1216" stroke="#243241" stroke-dasharray="3 5"/>
+
+<text x="66" y="146" class="m" font-size="14" letter-spacing="3.5" fill="#A3B0BB">GENERAL-PURPOSE SYSTEMS ENGINEER</text>
+<text x="60" y="242" class="s" font-size="100" font-weight="800" letter-spacing="-4" fill="#EEF0EA">Agnibha Ray<tspan fill="#FF7A45">.</tspan></text>
+<text x="66" y="294" class="f" font-size="36" fill="#97E5C6">systems, from the inside out.</text>
+
+<rect x="64" y="326" width="600" height="146" rx="10" fill="#0E141B" stroke="#243241"/>
+<path d="M64 352H664" stroke="#243241"/>
+<circle cx="84" cy="339" r="5" fill="#FF6B6B" fill-opacity=".8"/><circle cx="102" cy="339" r="5" fill="#F5BE85" fill-opacity=".8"/><circle cx="120" cy="339" r="5" fill="#97E5C6" fill-opacity=".8"/>
+<text x="364" y="344" class="m" font-size="12" fill="#66778A" text-anchor="middle">~/agnibha — zsh — 80×4</text>
+<g fill="#EEF0EA">
+<clipPath id="l1"><rect x="84" y="365" width="900" height="25"><animate attributeName="width" dur="6.2s" fill="freeze" calcMode="discrete" values="0;9.3;18.6;27.9;37.2;46.5;55.8;65.1;74.4;83.7;93.0;102.3;111.6;120.9;130.2;139.5;148.8;158.1;900" keyTimes="0;0.0556;0.0627;0.0699;0.0771;0.0842;0.0914;0.0986;0.1057;0.1129;0.1201;0.1272;0.1344;0.1416;0.1487;0.1559;0.1631;0.1703;0.1774"/></rect></clipPath><text x="86" y="382" class="m" font-size="15" clip-path="url(#l1)"><tspan fill="#FF7A45">$</tspan> whoami --verbose</text>
+<clipPath id="l2"><rect x="84" y="391" width="900" height="25"><animate attributeName="width" dur="6.2s" fill="freeze" calcMode="discrete" values="0;9.3;18.6;27.9;37.2;46.5;55.8;65.1;74.4;83.7;93.0;102.3;111.6;120.9;130.2;139.5;148.8;158.1;167.4;176.7;186.0;195.3;204.6;213.9;223.2;232.5;241.8;251.1;260.4;269.7;279.0;288.3;297.6;306.9;316.2;325.5;334.8;344.1;353.4;362.7;372.0;900" keyTimes="0;0.2309;0.236;0.2411;0.2463;0.2514;0.2565;0.2616;0.2667;0.2718;0.2769;0.2821;0.2872;0.2923;0.2974;0.3025;0.3076;0.3127;0.3179;0.323;0.3281;0.3332;0.3383;0.3434;0.3485;0.3537;0.3588;0.3639;0.369;0.3741;0.3792;0.3843;0.3895;0.3946;0.3997;0.4048;0.4099;0.415;0.4201;0.4253;0.4304;0.4355"/></rect></clipPath><text x="86" y="408" class="m" font-size="15" clip-path="url(#l2)"><tspan fill="#97E5C6">→</tspan> data engineer · financial data products</text>
+<clipPath id="l3"><rect x="84" y="415" width="900" height="25"><animate attributeName="width" dur="6.2s" fill="freeze" calcMode="discrete" values="0;9.3;18.6;27.9;37.2;46.5;55.8;65.1;74.4;83.7;93.0;102.3;111.6;120.9;130.2;139.5;148.8;158.1;167.4;176.7;186.0;195.3;204.6;213.9;223.2;232.5;241.8;251.1;260.4;269.7;279.0;288.3;297.6;306.9;316.2;325.5;334.8;344.1;353.4;362.7;372.0;900" keyTimes="0;0.4729;0.478;0.4831;0.4882;0.4933;0.4984;0.5035;0.5087;0.5138;0.5189;0.524;0.5291;0.5342;0.5393;0.5445;0.5496;0.5547;0.5598;0.5649;0.57;0.5751;0.5803;0.5854;0.5905;0.5956;0.6007;0.6058;0.6109;0.6161;0.6212;0.6263;0.6314;0.6365;0.6416;0.6467;0.6518;0.657;0.6621;0.6672;0.6723;0.6774"/></rect></clipPath><text x="86" y="432" class="m" font-size="15" clip-path="url(#l3)"><tspan fill="#97E5C6">→</tspan> after hours: a database, a cloud, agents</text>
+<clipPath id="l4"><rect x="84" y="439" width="900" height="25"><animate attributeName="width" dur="6.2s" fill="freeze" calcMode="discrete" values="0;9.3;18.6;27.9;37.2;46.5;55.8;65.1;74.4;83.7;93.0;102.3;111.6;120.9;130.2;139.5;148.8;158.1;167.4;176.7;186.0;195.3;204.6;213.9;223.2;232.5;241.8;251.1;260.4;269.7;279.0;900" keyTimes="0;0.7149;0.7201;0.7253;0.7305;0.7357;0.7409;0.7461;0.7513;0.7565;0.7617;0.7669;0.7721;0.7773;0.7825;0.7877;0.7929;0.7981;0.8033;0.8085;0.8137;0.8189;0.8241;0.8293;0.8345;0.8398;0.845;0.8502;0.8554;0.8606;0.8658;0.871"/></rect></clipPath><text x="86" y="456" class="m" font-size="15" clip-path="url(#l4)"><tspan fill="#97E5C6">→</tspan> go · python · typescript · sql</text>
 </g>
-<g stroke-linecap="round" stroke-linejoin="round">
-<path d="M826 128H875V208H919M1007 208H1064V295H1110M826 311H868V254H919" stroke="#97E5C6" stroke-opacity=".55" stroke-width="2"/>
-<path d="M1007 208H1110V128H1158M963 254V345H1030" stroke="#F5BE85" stroke-opacity=".45" stroke-width="2"/>
-<circle cx="875" cy="168" r="4" fill="#97E5C6"/><circle cx="1064" cy="252" r="4" fill="#97E5C6"/><circle cx="963" cy="303" r="4" fill="#F5BE85"/>
-<rect x="754" y="100" width="92" height="56" rx="8" fill="#182731" stroke="#41535A"/>
-<path d="M777 117H821M777 127H810M777 137H817" stroke="#A6D8C8" stroke-width="2"/>
-<rect x="919" y="164" width="88" height="90" rx="13" fill="#182D31" stroke="#97E5C6" stroke-opacity=".75"/>
-<rect x="943" y="189" width="40" height="40" rx="5" stroke="#97E5C6" stroke-width="2"/>
-<path d="M954 180V189M971 180V189M954 229V238M971 229V238M934 201H943M934 217H943M983 201H992M983 217H992" stroke="#97E5C6" stroke-width="2"/>
-<rect x="1110" y="267" width="82" height="56" rx="8" fill="#182731" stroke="#41535A"/>
-<path d="M1126 306L1137 289L1148 298L1160 281L1176 293" stroke="#97E5C6" stroke-width="2"/>
-<circle cx="1158" cy="128" r="21" fill="#2C2929" stroke="#F5BE85" stroke-opacity=".65"/>
-<path d="M1150 128H1166M1158 120V136" stroke="#F5BE85" stroke-width="2"/>
-<rect x="754" y="285" width="72" height="52" rx="8" fill="#182731" stroke="#41535A"/>
-<path d="M777 302L771 311L777 320M802 302L808 311L802 320M794 301L785 321" stroke="#B7BDD9" stroke-width="2"/>
+<rect x="388" y="444" width="9" height="16" fill="#97E5C6" class="blink" opacity="1"><animate attributeName="opacity" dur="6.2s" fill="freeze" calcMode="discrete" values="0;1" keyTimes="0;0.8871"/></rect>
+
+<path d="M940 465.0V140" stroke="#EEF0EA" stroke-opacity=".18" stroke-dasharray="2 5"/>
+<g style="animation:float0 6s 0.0s ease-in-out infinite">
+<polygon points="810.0,400 940,465.0 940,475.0 810.0,410" fill="#141C26" stroke="#F5BE85" stroke-opacity=".35"/>
+<polygon points="1070.0,400 940,465.0 940,475.0 1070.0,410" fill="#0C1219" stroke="#F5BE85" stroke-opacity=".35"/>
+<polygon points="940,335.0 1070.0,400 940,465.0 810.0,400" fill="#F5BE85" fill-opacity=".07" stroke="#F5BE85" stroke-opacity=".85"/>
+<g transform="matrix(1.3 0.65 -1.3 0.65 940 335.0)"><rect x="14" y="14" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="21" cy="21" r="2.6" fill="#F5BE85" style="animation:twinkle 1.2s 0.0s infinite"/><rect x="33" y="14" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="40" cy="21" r="2.6" fill="#F5BE85" style="animation:twinkle 1.5s 0.3s infinite"/><rect x="52" y="14" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="59" cy="21" r="2.6" fill="#F5BE85" style="animation:twinkle 1.7999999999999998s 0.6s infinite"/><rect x="71" y="14" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="78" cy="21" r="2.6" fill="#F5BE85" style="animation:twinkle 2.1s 0.9s infinite"/><rect x="14" y="33" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="21" cy="40" r="2.6" fill="#F5BE85" style="animation:twinkle 2.4s 0.9s infinite"/><rect x="33" y="33" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="40" cy="40" r="2.6" fill="#F5BE85" style="animation:twinkle 2.7s 0.2s infinite"/><rect x="52" y="33" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="59" cy="40" r="2.6" fill="#F5BE85" style="animation:twinkle 1.3s 0.5s infinite"/><rect x="71" y="33" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="78" cy="40" r="2.6" fill="#F5BE85" style="animation:twinkle 1.6s 0.8s infinite"/><rect x="14" y="52" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="21" cy="59" r="2.6" fill="#F5BE85" style="animation:twinkle 1.9s 0.8s infinite"/><rect x="33" y="52" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="40" cy="59" r="2.6" fill="#F5BE85" style="animation:twinkle 2.2s 0.1s infinite"/><rect x="52" y="52" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="59" cy="59" r="2.6" fill="#F5BE85" style="animation:twinkle 2.5s 0.4s infinite"/><rect x="71" y="52" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="78" cy="59" r="2.6" fill="#F5BE85" style="animation:twinkle 2.8s 0.7s infinite"/><rect x="14" y="71" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="21" cy="78" r="2.6" fill="#F5BE85" style="animation:twinkle 1.4s 0.7s infinite"/><rect x="33" y="71" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="40" cy="78" r="2.6" fill="#F5BE85" style="animation:twinkle 1.7s 0.0s infinite"/><rect x="52" y="71" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="59" cy="78" r="2.6" fill="#F5BE85" style="animation:twinkle 2.0s 0.3s infinite"/><rect x="71" y="71" width="14" height="14" stroke="#F5BE85" stroke-opacity=".5" vector-effect="non-scaling-stroke"/><circle cx="78" cy="78" r="2.6" fill="#F5BE85" style="animation:twinkle 2.3s 0.6s infinite"/></g>
+<path d="M1076.0 400H1112" stroke="#F5BE85" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<circle cx="1070.0" cy="400" r="3" fill="#F5BE85"/>
+<text x="1120" y="405" class="m" font-size="13" letter-spacing="1.5"><tspan fill="#66778A">01</tspan><tspan fill="#F5BE85" dx="8">BARE METAL</tspan></text>
+</g><g style="animation:float1 6s -0.35s ease-in-out infinite">
+<polygon points="810.0,354 940,419.0 940,429.0 810.0,364" fill="#141C26" stroke="#97E5C6" stroke-opacity=".35"/>
+<polygon points="1070.0,354 940,419.0 940,429.0 1070.0,364" fill="#0C1219" stroke="#97E5C6" stroke-opacity=".35"/>
+<polygon points="940,289.0 1070.0,354 940,419.0 810.0,354" fill="#97E5C6" fill-opacity=".07" stroke="#97E5C6" stroke-opacity=".85"/>
+<g transform="matrix(1.3 0.65 -1.3 0.65 940 289.0)"><path d="M15 18h70" stroke="#97E5C6" stroke-width="2" stroke-opacity=".7" vector-effect="non-scaling-stroke"/><path d="M15 33h55" stroke="#97E5C6" stroke-width="2" stroke-opacity=".7" vector-effect="non-scaling-stroke"/><path d="M15 48h80" stroke="#97E5C6" stroke-width="2" stroke-opacity=".7" vector-effect="non-scaling-stroke"/><path d="M15 63h40" stroke="#97E5C6" stroke-width="2" stroke-opacity=".7" vector-effect="non-scaling-stroke"/><path d="M15 78h65" stroke="#97E5C6" stroke-width="2" stroke-opacity=".7" vector-effect="non-scaling-stroke"/></g>
+<path d="M1076.0 354H1112" stroke="#97E5C6" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<circle cx="1070.0" cy="354" r="3" fill="#97E5C6"/>
+<text x="1120" y="359" class="m" font-size="13" letter-spacing="1.5"><tspan fill="#66778A">02</tspan><tspan fill="#97E5C6" dx="8">STORAGE</tspan></text>
+</g><g style="animation:float2 6s -0.7s ease-in-out infinite">
+<polygon points="810.0,308 940,373.0 940,383.0 810.0,318" fill="#141C26" stroke="#7CC4FF" stroke-opacity=".35"/>
+<polygon points="1070.0,308 940,373.0 940,383.0 1070.0,318" fill="#0C1219" stroke="#7CC4FF" stroke-opacity=".35"/>
+<polygon points="940,243.0 1070.0,308 940,373.0 810.0,308" fill="#7CC4FF" fill-opacity=".07" stroke="#7CC4FF" stroke-opacity=".85"/>
+<g transform="matrix(1.3 0.65 -1.3 0.65 940 243.0)"><circle cx="17" cy="17" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="30" cy="17" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="43" cy="17" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="56" cy="17" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="69" cy="17" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="82" cy="17" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="17" cy="30" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="30" cy="30" r="2" fill="#7CC4FF" fill-opacity="0.45"/><circle cx="43" cy="30" r="2" fill="#7CC4FF" fill-opacity="0.65"/><circle cx="56" cy="30" r="2" fill="#7CC4FF" fill-opacity="0.8500000000000001"/><circle cx="69" cy="30" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="82" cy="30" r="2" fill="#7CC4FF" fill-opacity="0.45"/><circle cx="17" cy="43" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="30" cy="43" r="2" fill="#7CC4FF" fill-opacity="0.65"/><circle cx="43" cy="43" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="56" cy="43" r="2" fill="#7CC4FF" fill-opacity="0.65"/><circle cx="69" cy="43" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="82" cy="43" r="2" fill="#7CC4FF" fill-opacity="0.65"/><circle cx="17" cy="56" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="30" cy="56" r="2" fill="#7CC4FF" fill-opacity="0.8500000000000001"/><circle cx="43" cy="56" r="2" fill="#7CC4FF" fill-opacity="0.65"/><circle cx="56" cy="56" r="2" fill="#7CC4FF" fill-opacity="0.45"/><circle cx="69" cy="56" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="82" cy="56" r="2" fill="#7CC4FF" fill-opacity="0.8500000000000001"/><circle cx="17" cy="69" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="30" cy="69" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="43" cy="69" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="56" cy="69" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="69" cy="69" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="82" cy="69" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="17" cy="82" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="30" cy="82" r="2" fill="#7CC4FF" fill-opacity="0.45"/><circle cx="43" cy="82" r="2" fill="#7CC4FF" fill-opacity="0.65"/><circle cx="56" cy="82" r="2" fill="#7CC4FF" fill-opacity="0.8500000000000001"/><circle cx="69" cy="82" r="2" fill="#7CC4FF" fill-opacity="0.25"/><circle cx="82" cy="82" r="2" fill="#7CC4FF" fill-opacity="0.45"/></g>
+<path d="M1076.0 308H1112" stroke="#7CC4FF" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<circle cx="1070.0" cy="308" r="3" fill="#7CC4FF"/>
+<text x="1120" y="313" class="m" font-size="13" letter-spacing="1.5"><tspan fill="#66778A">03</tspan><tspan fill="#7CC4FF" dx="8">DATA</tspan></text>
+</g><g style="animation:float3 6s -1.0499999999999998s ease-in-out infinite">
+<polygon points="810.0,262 940,327.0 940,337.0 810.0,272" fill="#141C26" stroke="#B9A7FF" stroke-opacity=".35"/>
+<polygon points="1070.0,262 940,327.0 940,337.0 1070.0,272" fill="#0C1219" stroke="#B9A7FF" stroke-opacity=".35"/>
+<polygon points="940,197.0 1070.0,262 940,327.0 810.0,262" fill="#B9A7FF" fill-opacity=".07" stroke="#B9A7FF" stroke-opacity=".85"/>
+<g transform="matrix(1.3 0.65 -1.3 0.65 940 197.0)"><path d="M20 30h60M20 50h45M20 70h55" stroke="#B9A7FF" stroke-width="2" stroke-opacity=".7" stroke-dasharray="6 5" style="animation:dash 2s linear infinite" vector-effect="non-scaling-stroke"/></g>
+<path d="M1076.0 262H1112" stroke="#B9A7FF" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<circle cx="1070.0" cy="262" r="3" fill="#B9A7FF"/>
+<text x="1120" y="267" class="m" font-size="13" letter-spacing="1.5"><tspan fill="#66778A">04</tspan><tspan fill="#B9A7FF" dx="8">APIS</tspan></text>
+</g><g style="animation:float4 6s -1.4s ease-in-out infinite">
+<polygon points="810.0,216 940,281.0 940,291.0 810.0,226" fill="#141C26" stroke="#EEF0EA" stroke-opacity=".35"/>
+<polygon points="1070.0,216 940,281.0 940,291.0 1070.0,226" fill="#0C1219" stroke="#EEF0EA" stroke-opacity=".35"/>
+<polygon points="940,151.0 1070.0,216 940,281.0 810.0,216" fill="#EEF0EA" fill-opacity=".07" stroke="#EEF0EA" stroke-opacity=".85"/>
+<g transform="matrix(1.3 0.65 -1.3 0.65 940 151.0)"><rect x="18" y="18" width="64" height="64" rx="4" stroke="#EEF0EA" stroke-opacity=".6" vector-effect="non-scaling-stroke"/><path d="M18 30h64M28 44h30M28 56h40M28 68h22" stroke="#EEF0EA" stroke-opacity=".5" vector-effect="non-scaling-stroke"/></g>
+<path d="M1076.0 216H1112" stroke="#EEF0EA" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<circle cx="1070.0" cy="216" r="3" fill="#EEF0EA"/>
+<text x="1120" y="221" class="m" font-size="13" letter-spacing="1.5"><tspan fill="#66778A">05</tspan><tspan fill="#EEF0EA" dx="8">PRODUCT</tspan></text>
+</g><g style="animation:float5 6s -1.75s ease-in-out infinite">
+<polygon points="810.0,170 940,235.0 940,245.0 810.0,180" fill="#141C26" stroke="#FF7A45" stroke-opacity=".35"/>
+<polygon points="1070.0,170 940,235.0 940,245.0 1070.0,180" fill="#0C1219" stroke="#FF7A45" stroke-opacity=".35"/>
+<polygon points="940,105.0 1070.0,170 940,235.0 810.0,170" fill="#FF7A45" fill-opacity=".07" stroke="#FF7A45" stroke-opacity=".85"/>
+<g transform="matrix(1.3 0.65 -1.3 0.65 940 105.0)"><circle cx="50" cy="50" r="30" stroke="#FF7A45" stroke-opacity=".5" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="14" stroke="#FF7A45" stroke-opacity=".8" vector-effect="non-scaling-stroke"/><circle cx="50" cy="50" r="4" fill="#FF7A45"/></g>
+<path d="M1076.0 170H1112" stroke="#FF7A45" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<circle cx="1070.0" cy="170" r="3" fill="#FF7A45"/>
+<text x="1120" y="175" class="m" font-size="13" letter-spacing="1.5"><tspan fill="#66778A">06</tspan><tspan fill="#FF7A45" dx="8">AGENTS</tspan></text>
 </g>
-<g fill="#91A7B4" font-family="'Courier New',monospace" font-size="12" letter-spacing="2">
-<text x="780" y="179">DATA</text><text x="932" y="280">ENGINE</text><text x="773" y="361">API</text><text x="1114" y="349">PRODUCT</text>
-</g></svg>
+<circle r="3.5" fill="#EEF0EA"><animateMotion dur="3.2s" repeatCount="indefinite" path="M940 440V144"/><animate attributeName="opacity" values="0;1;1;0" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="880" cy="150" r="1.4" fill="#FF7A45" style="animation:rise 3.0s -0.00s ease-out infinite"/><circle cx="927" cy="163" r="2.0999999999999996" fill="#F5BE85" style="animation:rise 4.0s -0.53s ease-out infinite"/><circle cx="974" cy="151" r="2.8" fill="#FF6B6B" style="animation:rise 5.0s -1.06s ease-out infinite"/><circle cx="901" cy="164" r="1.4" fill="#FF7A45" style="animation:rise 3.5s -1.59s ease-out infinite"/><circle cx="948" cy="152" r="2.0999999999999996" fill="#F5BE85" style="animation:rise 4.5s -2.12s ease-out infinite"/><circle cx="995" cy="165" r="2.8" fill="#FF6B6B" style="animation:rise 3.0s -2.65s ease-out infinite"/><circle cx="922" cy="153" r="1.4" fill="#FF7A45" style="animation:rise 4.0s -3.18s ease-out infinite"/><circle cx="969" cy="166" r="2.0999999999999996" fill="#F5BE85" style="animation:rise 5.0s -3.71s ease-out infinite"/><circle cx="896" cy="154" r="2.8" fill="#FF6B6B" style="animation:rise 3.5s -4.24s ease-out infinite"/><circle cx="943" cy="167" r="1.4" fill="#FF7A45" style="animation:rise 4.5s -4.77s ease-out infinite"/><circle cx="990" cy="155" r="2.0999999999999996" fill="#F5BE85" style="animation:rise 3.0s -5.30s ease-out infinite"/><circle cx="917" cy="168" r="2.8" fill="#FF6B6B" style="animation:rise 4.0s -5.83s ease-out infinite"/>
+<text x="1216" y="486" class="f" font-size="15" fill="#66778A" text-anchor="end">fig. 1 — the whole path, exploded.</text>
+
+<rect x="32" y="512" width="1216" height="38" rx="6" fill="#0E141B" stroke="#243241"/>
+<clipPath id="tk"><rect x="33" y="512" width="1214" height="38"/></clipPath>
+<g clip-path="url(#tk)"><g style="animation:ticker 48s linear infinite"><text x="48" y="537" class="m" font-size="13" letter-spacing="2.5" fill="#A3B0BB" textLength="1960" lengthAdjust="spacing">LSM TREES <tspan fill="#FF7A45">◆</tspan> WRITE-AHEAD LOGS <tspan fill="#FF7A45">◆</tspan> BLOOM FILTERS <tspan fill="#FF7A45">◆</tspan> SSTABLES <tspan fill="#FF7A45">◆</tspan> COMPACTION <tspan fill="#FF7A45">◆</tspan> CONTROL PLANES <tspan fill="#FF7A45">◆</tspan> BARE METAL <tspan fill="#FF7A45">◆</tspan> S3 <tspan fill="#FF7A45">◆</tspan> POSTGRES <tspan fill="#FF7A45">◆</tspan> PARQUET <tspan fill="#FF7A45">◆</tspan> TERRAFORM <tspan fill="#FF7A45">◆</tspan> TOOL-CALLING AGENTS <tspan fill="#FF7A45">◆</tspan> MCP <tspan fill="#FF7A45">◆</tspan> </text><text x="2008" y="537" class="m" font-size="13" letter-spacing="2.5" fill="#A3B0BB" textLength="1960" lengthAdjust="spacing">LSM TREES <tspan fill="#FF7A45">◆</tspan> WRITE-AHEAD LOGS <tspan fill="#FF7A45">◆</tspan> BLOOM FILTERS <tspan fill="#FF7A45">◆</tspan> SSTABLES <tspan fill="#FF7A45">◆</tspan> COMPACTION <tspan fill="#FF7A45">◆</tspan> CONTROL PLANES <tspan fill="#FF7A45">◆</tspan> BARE METAL <tspan fill="#FF7A45">◆</tspan> S3 <tspan fill="#FF7A45">◆</tspan> POSTGRES <tspan fill="#FF7A45">◆</tspan> PARQUET <tspan fill="#FF7A45">◆</tspan> TERRAFORM <tspan fill="#FF7A45">◆</tspan> TOOL-CALLING AGENTS <tspan fill="#FF7A45">◆</tspan> MCP <tspan fill="#FF7A45">◆</tspan> </text></g></g>
+
+</svg>

@@ -1,15 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" fill="none" role="img" aria-labelledby="title desc">
-    <title id="title">lite-claw</title><desc id="desc">03 / AGENT TOOLING. A small runtime. Useful tools. CHAT → ACT → REPLY</desc>
-    <rect width="640" height="240" rx="12" fill="#1B1B2B"/>
-    <path d="M1 1H639V239H1Z" stroke="#BEB8F4" stroke-opacity=".12"/>
-    <text x="30" y="39" fill="#BEB8F4" font-family="'Courier New',monospace" font-size="13" letter-spacing="2">03 / AGENT TOOLING</text>
-    <text x="27" y="123" fill="#F0F2EF" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">lite-claw</text>
-    <text x="30" y="161" fill="#B5C0CB" font-family="Arial,Helvetica,sans-serif" font-size="18">A small runtime. Useful tools.</text>
-    <text x="30" y="211" fill="#BEB8F4" font-family="'Courier New',monospace" font-size="13" letter-spacing="1">GO / LLM / TOOLS / MEMORY</text>
-    <g stroke="#BEB8F4" color="#BEB8F4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M450 73H519Q554 73 554 109V131Q554 167 519 167H450Q415 167 415 131V109Q415 73 450 73Z" stroke-dasharray="4 5" opacity=".5"/>
-    <rect x="389" y="100" width="54" height="40" rx="7"/><path d="M404 115H429M404 124H420"/>
-    <rect x="526" y="100" width="55" height="40" rx="7"/><path d="M541 111L535 120L541 129M565 111L571 120L565 129M557 111L549 129"/>
-    <path d="M463 73H486M480 68L486 73L480 78M506 167H483M489 162L483 167L489 172"/>
-    <circle cx="484" cy="120" r="18" fill="currentColor" fill-opacity=".1"/><path d="M484 109V131M473 120H495"/></g>
-    <text x="488" y="213" text-anchor="middle" fill="#BEB8F4" fill-opacity=".6" font-family="'Courier New',monospace" font-size="11" letter-spacing="2">CHAT → ACT → REPLY</text>
-    </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" fill="none" role="img" aria-labelledby="t d">
+<title id="t">lite-claw — agent gateway</title><desc id="d">a useful agent, small runtime. ◌ MVP. link: whatsapp ↔ models; llm: ollama · openai-compat; tools: fs · shell · memory</desc>
+<style>
+.m{font-family:ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace} .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .f{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;font-style:italic}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+@keyframes dash{to{stroke-dashoffset:-40}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-90px);opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes spin{to{transform:rotate(360deg)}}</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#A1B4BB" fill-opacity=".11"/></pattern>
+
+</defs>
+
+<rect x=".5" y=".5" width="599" height="339" rx="16" fill="#0E141B" stroke="#B9A7FF" stroke-opacity=".28"/>
+<rect x="300" y="64" width="284" height="262" rx="10" fill="url(#dots)"/>
+<text x="32" y="44" class="m" font-size="14" letter-spacing="2" fill="#B9A7FF">MODULE 03 <tspan fill="#66778A">/ AGENT GATEWAY</tspan></text>
+<rect x="503.0" y="25" width="73.0" height="26" rx="13" fill="#B9A7FF" fill-opacity=".1" stroke="#B9A7FF" stroke-opacity=".45"/>
+<text x="539.5" y="43" class="m" font-size="13" letter-spacing="1" fill="#B9A7FF" text-anchor="middle">◌ MVP</text>
+<text x="29" y="128" class="s" font-size="58" font-weight="800" letter-spacing="-2.5" fill="#EEF0EA">lite-claw</text>
+<text x="32" y="166" class="f" font-size="21" fill="#A3B0BB">a useful agent, small runtime.</text>
+<path d="M32 194H276" stroke="#243241" stroke-dasharray="3 4"/>
+<text x="32" y="226" class="m" font-size="15"><tspan fill="#66778A">link  </tspan><tspan fill="#A3B0BB" x="96">whatsapp ↔ models</tspan></text><text x="32" y="250" class="m" font-size="15"><tspan fill="#66778A">llm   </tspan><tspan fill="#A3B0BB" x="96">ollama · openai-compat</tspan></text><text x="32" y="274" class="m" font-size="15"><tspan fill="#66778A">tools </tspan><tspan fill="#A3B0BB" x="96">fs · shell · memory</tspan></text>
+<text x="32" y="318" class="m" font-size="13" letter-spacing="1.5" fill="#B9A7FF">GO · LLM TOOL USE · MESSAGING</text>
+
+<path d="M372 118H430M510 118H520" stroke="#B9A7FF" stroke-opacity=".45" stroke-dasharray="4 4" style="animation:dash 1.2s linear infinite"/>
+<path d="M470 176C470 228 346 226 350 262C354 292 560 292 558 262C556 228 470 228 470 176" stroke="#B9A7FF" stroke-opacity=".35" stroke-dasharray="3 5"/>
+<rect x="312" y="96" width="62" height="40" rx="12" fill="#141C26" stroke="#97E5C6" stroke-opacity=".8"/><path d="M322 136l-6 10l16-10" fill="#141C26" stroke="#97E5C6" stroke-opacity=".8" stroke-linejoin="round"/>
+<circle cx="331" cy="116" r="3" fill="#97E5C6" style="animation:twinkle 1.2s 0.0s infinite"/><circle cx="343" cy="116" r="3" fill="#97E5C6" style="animation:twinkle 1.2s 0.2s infinite"/><circle cx="355" cy="116" r="3" fill="#97E5C6" style="animation:twinkle 1.2s 0.4s infinite"/>
+<text x="343" y="166" class="m" font-size="11" fill="#66778A" text-anchor="middle">CHAT</text>
+<circle cx="470" cy="128" r="40" fill="#B9A7FF" fill-opacity=".08" stroke="#B9A7FF" stroke-opacity=".8"/>
+<circle cx="470" cy="128" r="48" stroke="#B9A7FF" stroke-opacity=".25" stroke-dasharray="2 6" style="animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center"/>
+<path d="M452 112c10 4 14 14 12 26M466 106c8 8 9 20 4 30M482 110c5 9 2 20-6 28" stroke="#B9A7FF" stroke-width="3.5" stroke-linecap="round"/>
+<text x="470" y="194" class="m" font-size="11" fill="#66778A" text-anchor="middle">GATEWAY</text>
+<rect x="522" y="98" width="58" height="40" rx="7" fill="#141C26" stroke="#FF7A45" stroke-opacity=".8"/>
+<text x="551" y="123" class="m" font-size="13" font-weight="700" fill="#FF7A45" text-anchor="middle">LLM</text>
+<text x="551" y="160" class="m" font-size="11" fill="#66778A" text-anchor="middle">MODEL</text>
+<rect x="324" y="250" width="52" height="26" rx="5" fill="#0A0E13" stroke="#B9A7FF" stroke-opacity=".6"/><text x="350" y="268" class="m" font-size="12" fill="#A3B0BB" text-anchor="middle">fs</text><rect x="428" y="250" width="52" height="26" rx="5" fill="#0A0E13" stroke="#B9A7FF" stroke-opacity=".6"/><text x="454" y="268" class="m" font-size="12" fill="#A3B0BB" text-anchor="middle">shell</text><rect x="530" y="250" width="52" height="26" rx="5" fill="#0A0E13" stroke="#B9A7FF" stroke-opacity=".6"/><text x="556" y="268" class="m" font-size="12" fill="#A3B0BB" text-anchor="middle">mem</text>
+<text x="454" y="312" class="f" font-size="14" fill="#66778A" text-anchor="middle">the tool-calling loop</text>
+<circle r="4" fill="#97E5C6"><animateMotion dur="2.4s" repeatCount="indefinite" path="M374 118H430"/></circle>
+<circle r="4" fill="#FF7A45"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M520 118H510"/></circle>
+<circle r="4.5" fill="#B9A7FF"><animateMotion dur="5s" repeatCount="indefinite" path="M470 176C470 228 346 226 350 262C354 292 560 292 558 262C556 228 470 228 470 176"/></circle>
+</svg>
