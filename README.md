@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="AGNI-26 datasheet, rev 2026.12. Agnibha Ray — general-purpose systems engineer. Systems, from the inside out. Data engineer on financial data products; after hours, a database, a cloud and agents. Go, Python, TypeScript, SQL." width="100%" />
+  <img src="./assets/hero.svg" alt="AGNI-26 datasheet, rev 2026.12. Agnibha Ray — general-purpose systems engineer. Systems, from the inside out. Data engineer on financial data products; after hours, a database, a cloud and agents. Go, Python, TypeScript, SQL." width="100%" />
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@ I build **storage engines, data platforms, developer tools, and the products aro
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/AgnibhaRay/sider"><img src="./assets/sider.svg" alt="Module 01 — Sider, a storage engine in Go. Animated LSM tree: writes fill the memtable, flush to L0 and compact down levels." width="100%" /></a>
+<a href="https://github.com/AgnibhaRay/sider"><img src="./assets/module-sider.svg" alt="Module 01 — Sider, a storage engine in Go. Animated LSM tree: writes fill the memtable, flush to L0 and compact down levels." width="100%" /></a>
 
 A persistent key-value store built on an **LSM tree** — write-ahead log, Bloom filters, SSTables, compaction. Durable TTL, Pub/Sub, prefix invalidation and **Python + Java clients** carry it past storage internals into application caching and event delivery.
 
@@ -48,7 +48,7 @@ A persistent key-value store built on an **LSM tree** — write-ahead log, Bloom
 </td>
 <td width="50%" valign="top">
 
-<a href="https://www.skiffcloud.app"><img src="./assets/skiff.svg" alt="Module 02 — Skiff, a cloud platform in developer preview. A small boat carries containers over a bare-metal server rack." width="100%" /></a>
+<a href="https://www.skiffcloud.app"><img src="./assets/module-skiff.svg" alt="Module 02 — Skiff, a cloud platform in developer preview. A small boat carries containers over a bare-metal server rack." width="100%" /></a>
 
 A cloud platform on my own bare metal: a **Go control plane**, container deployments, tenant accounts, PostgreSQL and S3-compatible object storage. A web console, CLI and **MCP server** open it to developers *and* AI agents. Developer preview; source is private.
 
@@ -59,7 +59,7 @@ A cloud platform on my own bare metal: a **Go control plane**, container deploym
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/AgnibhaRay/lite-claw"><img src="./assets/lite-claw.svg" alt="Module 03 — lite-claw, an agent gateway MVP. A chat bubble talks to a gateway, which talks to a model and loops through fs, shell and memory tools." width="100%" /></a>
+<a href="https://github.com/AgnibhaRay/lite-claw"><img src="./assets/module-lite-claw.svg" alt="Module 03 — lite-claw, an agent gateway MVP. A chat bubble talks to a gateway, which talks to a model and loops through fs, shell and memory tools." width="100%" /></a>
 
 A lightweight **agent gateway in Go** that wires WhatsApp to Ollama and OpenAI-compatible models. A tool-calling loop, file and shell tools, memory and per-chat sessions — an experiment in how useful an agent can be on a *small* runtime. MVP.
 
@@ -68,7 +68,7 @@ A lightweight **agent gateway in Go** that wires WhatsApp to Ollama and OpenAI-c
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/AgnibhaRay/IAPI"><img src="./assets/iapi.svg" alt="Module 04 — IAPI, India Airfare Price Index, an SIH 2026 prototype. A plane rides an index line above a base-100 rule." width="100%" /></a>
+<a href="https://github.com/AgnibhaRay/IAPI"><img src="./assets/module-iapi.svg" alt="Module 04 — IAPI, India Airfare Price Index, an SIH 2026 prototype. A plane rides an index line above a base-100 rule." width="100%" /></a>
 
 An **India Airfare Price Index** prototype for SIH 2026: source quotes become route-level **Jevons** indices and a weighted **Laspeyres** aggregate. Go owns the API and index engine, Python the source adapters, and a Next.js desk handles quote review, recompilation and audit trails. *Not an official MoSPI product.*
 

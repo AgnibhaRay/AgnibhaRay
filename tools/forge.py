@@ -197,7 +197,7 @@ def header():
 <g clip-path="url(#tk)"><g style="animation:ticker 48s linear infinite">{tick(48)}{tick(48 + TL)}</g></g>
 """
     css = float_css + f"@keyframes ticker{{to{{transform:translateX(-{TL}px)}}}}"
-    svg("header.svg", W, H, "Agnibha Ray — systems, from the inside out",
+    svg("hero.svg", W, H, "Agnibha Ray — systems, from the inside out",
         "Datasheet-style banner. Agnibha Ray, general-purpose systems engineer based in Tribeni, India. "
         "Data engineer on financial data products; after hours building a database, a bare-metal cloud and AI agents. "
         "Works in Go, Python, TypeScript and SQL. An exploded diagram stacks bare metal, storage, data, APIs, product and agents.",
@@ -251,7 +251,7 @@ def module_card(name, idx, kind, title, tagline, status, accent, specs, tags, ar
 {spec_txt}
 <text x="32" y="{H - 22}" class="m" font-size="13" letter-spacing="1.5" fill="{accent}">{esc(tags)}</text>
 {art}"""
-    svg(f"{name}.svg", W, H, f"{title} — {kind.lower()}", f"{tagline} {status}. " + "; ".join(f"{k}: {v}" for k, v in specs), body, css, defs)
+    svg(f"module-{name}.svg", W, H, f"{title} — {kind.lower()}", f"{tagline} {status}. " + "; ".join(f"{k}: {v}" for k, v in specs), body, css, defs)
 
 
 def modules():
